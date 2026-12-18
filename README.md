@@ -33,30 +33,10 @@ Before code, I spent **11+ years as a film, TV and advertising editor** (Atresme
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://pomodorise.vercel.app">⏱️ PomodoRise</a></h3>
-      <p>Full stack productivity app in TypeScript: Pomodoro sessions, tasks, gamification and stats. REST API with JWT auth, tested with Jest.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Jest</code></p>
-      <p><a href="https://pomodorise.vercel.app">Live demo</a> · <a href="https://github.com/alejandrogoscu/pomodorise">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://pablolloretportfolio.vercel.app">🎬 Pablo Lloret Portfolio</a></h3>
-      <p>Portfolio for a professional video editor, built end to end, with its own admin dashboard so the client manages projects and content without touching code.</p>
-      <p><code>JavaScript</code> <code>React</code> <code>Node.js</code> <code>Express</code></p>
-      <p><a href="https://pablolloretportfolio.vercel.app">Live demo</a> · <a href="https://github.com/alejandrogoscu/PabloLloretPortfolio">Code</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://mercatgo.vercel.app">🧺 mercatGO</a></h3>
-      <p>Explore Valencia's local markets: filter them, read about their history and architecture, and track the ones you've visited.</p>
-      <p><code>React</code> <code>Redux Toolkit</code> <code>React Router</code></p>
-      <p><a href="https://mercatgo.vercel.app">Live demo</a> · <a href="https://github.com/alejandrogoscu/mercatGO">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://alejandrogoscu.vercel.app">🪪 PortfolioAG</a></h3>
-      <p>My personal portfolio, designed as a modern digital business card: projects, skills and a bit about who I am.</p>
-      <p><code>JavaScript</code> <code>React</code></p>
-      <p><a href="https://alejandrogoscu.vercel.app">Live demo</a> · <a href="https://github.com/alejandrogoscu/PortfolioAG">Code</a></p>
+      <h3><a href="https://github.com/alejandrogoscu/fileshelf-extension">🗂️ FileShelf</a></h3>
+      <p>VS Code extension that gives you a virtual, filtered and colored view of the folders and files you pick, without touching your files.</p>
+      <p><code>TypeScript</code> <code>VS Code API</code></p>
+      <p><a href="https://marketplace.visualstudio.com/items?itemName=goscuDev.fileshelf">Marketplace</a> · <a href="https://github.com/alejandrogoscu/fileshelf-extension">Code</a></p>
     </td>
   </tr>
 </table>
